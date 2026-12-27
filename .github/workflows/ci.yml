@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unit:
+    name: offline/unit + gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync pinned environment
+        run: uv sync --frozen --all-extras
+      - name: Lint
+        run: uv run ruff check .
+      - name: Regenerate checked-in evidence
+        run: uv run python experiments/run_all.py
+      - name: Evaluate pre-registered gate
+        run: uv run python experiments/check_gate.py
+      - name: Verify reports and gate.json are fresh
+        run: git diff --exit-code -- reports
+      - name: Run offline/unit tests
+        run: uv run pytest -q -m "not live"
+      - name: Build wheel and sdist
+        run: uv build
+
+  live:
+    name: live encoder tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync pinned environment
+        run: uv sync --frozen --all-extras
+      - name: Regenerate checked-in evidence
+        run: uv run python experiments/run_all.py
+      - name: Evaluate pre-registered gate
+        run: uv run python experiments/check_gate.py
+      - name: S2 live reproduction (both encoder libraries)
+        run: uv run pytest -q tests/global_oof
+      - name: Run live tests
+        run: uv run pytest -q -m live

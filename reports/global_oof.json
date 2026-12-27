@@ -1,0 +1,146 @@
+{
+  "by_library": {
+    "category_encoders": {
+      "all_leak_detected": true,
+      "fixtures": 2,
+      "max_abs_delta": 3.6193033773293806,
+      "min_changed_cells_fold": 240,
+      "min_changed_training_cells_total": 960,
+      "split_violations": 0
+    },
+    "sklearn": {
+      "all_leak_detected": true,
+      "fixtures": 2,
+      "max_abs_delta": 7.983627832460798,
+      "min_changed_cells_fold": 240,
+      "min_changed_training_cells_total": 960,
+      "split_violations": 0
+    }
+  },
+  "cell_change_threshold": 1e-10,
+  "description": "Globally precomputed out-of-fold target encodings sliced inside an outer CV loop; designated fixtures for both encoder libraries.",
+  "fixtures": [
+    {
+      "arrangement": "global_oof_kfold",
+      "changed_training_cells_per_fold": [
+        347,
+        351,
+        342,
+        349
+      ],
+      "changed_training_cells_total": 1389,
+      "config_id": "sklearn__stratified_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "fixture_id": "sklearn_binary_stratified",
+      "leak_detected": true,
+      "library": "sklearn",
+      "max_abs_delta": 1.0,
+      "min_changed_cells_fold": 342,
+      "n_rows": 240,
+      "outer_folds": 4,
+      "seed": 5100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "changed_training_cells_per_fold": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "changed_training_cells_total": 960,
+      "config_id": "sklearn__shuffled_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "fixture_id": "sklearn_continuous_shuffled",
+      "leak_detected": true,
+      "library": "sklearn",
+      "max_abs_delta": 7.983627832460798,
+      "min_changed_cells_fold": 240,
+      "n_rows": 160,
+      "outer_folds": 4,
+      "seed": 5200,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "changed_training_cells_per_fold": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "changed_training_cells_total": 1440,
+      "config_id": "category_encoders__stratified_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "fixture_id": "category_encoders_binary_stratified",
+      "leak_detected": true,
+      "library": "category_encoders",
+      "max_abs_delta": 0.26955454511941274,
+      "min_changed_cells_fold": 360,
+      "n_rows": 240,
+      "outer_folds": 4,
+      "seed": 5100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "changed_training_cells_per_fold": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "changed_training_cells_total": 960,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "fixture_id": "category_encoders_continuous_shuffled",
+      "leak_detected": true,
+      "library": "category_encoders",
+      "max_abs_delta": 3.6193033773293806,
+      "min_changed_cells_fold": 240,
+      "n_rows": 160,
+      "outer_folds": 4,
+      "seed": 5200,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    }
+  ],
+  "generated_by": "experiments/run_all.py",
+  "phase": "global_oof",
+  "split_membership_checks": 144,
+  "split_membership_violations": 0
+}

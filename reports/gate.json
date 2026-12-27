@@ -1,0 +1,229 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "coverage.json exactly 144 configurations across 2 encoder libraries, 3 split strategies, 4 preprocessing arrangements, 6 deterministic datasets per combination.",
+      "id": "S1",
+      "observed": {
+        "arrangement_counts": {
+          "global_oof_grouped": 36,
+          "global_oof_kfold": 36,
+          "nested_fold_oof": 36,
+          "outer_fit_direct": 36
+        },
+        "arrangements": [
+          "global_oof_grouped",
+          "global_oof_kfold",
+          "nested_fold_oof",
+          "outer_fit_direct"
+        ],
+        "configurations": 144,
+        "coverage_report_summary_configurations": 144,
+        "dataset_count": 6,
+        "dataset_counts": {
+          "d100_binary_a": 24,
+          "d120_binary_b": 24,
+          "d160_continuous_c": 24,
+          "d240_binary_d": 24,
+          "d360_continuous_e": 24,
+          "d600_binary_f": 24
+        },
+        "distinct_combinations": 144,
+        "executed_configurations": 144,
+        "libraries": [
+          "category_encoders",
+          "sklearn"
+        ],
+        "library_counts": {
+          "category_encoders": 72,
+          "sklearn": 72
+        },
+        "max_configs_per_combination": 1,
+        "min_configs_per_combination": 1,
+        "nonempty_baseline_evidence": true,
+        "row_count_max": 600,
+        "row_count_min": 100,
+        "rows_within_100_2000": true,
+        "split_strategies": [
+          "group_kfold",
+          "shuffled_kfold",
+          "stratified_kfold"
+        ],
+        "split_strategy_counts": {
+          "group_kfold": 48,
+          "shuffled_kfold": 48,
+          "stratified_kfold": 48
+        },
+        "unique_config_ids": 144
+      },
+      "passed": true,
+      "threshold": "144 executed configurations; 2x3x4x6 cross-cells each populated exactly once"
+    },
+    {
+      "description": "pytest tests/global_oof reproduces outer-validation influence in both libraries using globally precomputed out-of-fold encodings; >=10 changed training cells per library in designated fixtures.",
+      "id": "S2",
+      "observed": {
+        "by_library": {
+          "category_encoders": {
+            "all_leak_detected": true,
+            "fixtures": 2,
+            "max_abs_delta": 3.6193033773293806,
+            "min_changed_cells_fold": 240,
+            "min_changed_training_cells_total": 960,
+            "split_violations": 0
+          },
+          "sklearn": {
+            "all_leak_detected": true,
+            "fixtures": 2,
+            "max_abs_delta": 7.983627832460798,
+            "min_changed_cells_fold": 240,
+            "min_changed_training_cells_total": 960,
+            "split_violations": 0
+          }
+        },
+        "changed_training_cells_min_fold_per_library": {
+          "category_encoders": 240,
+          "sklearn": 240
+        },
+        "fixtures": 4,
+        "libraries": [
+          "category_encoders",
+          "sklearn"
+        ],
+        "split_membership_violations": 0,
+        "tests_global_oof_files": [
+          "tests/global_oof/test_global_oof.py"
+        ],
+        "tests_global_oof_present": true
+      },
+      "passed": true,
+      "threshold": "both libraries, each designated fixture leak_detected and >=10 changed training cells (per fold and total); pytest tests/global_oof present"
+    },
+    {
+      "description": "72 unsafe + 72 safe configurations; detection.true_positive >=70 and false_positive <=1 vs independent row-dependency oracle.",
+      "id": "S3",
+      "observed": {
+        "clean_nested_false_positive": 0,
+        "clean_nested_total": 36,
+        "configurations": 144,
+        "false_negative": 0,
+        "false_positive": 0,
+        "oracle_module": "foldfence.oracle.oracle_row_dependency",
+        "safe_configurations": 72,
+        "true_negative": 72,
+        "true_positive": 72,
+        "unsafe_configurations": 72
+      },
+      "passed": true,
+      "threshold": "72 unsafe and 72 safe; true_positive >=70; false_positive <=1"
+    },
+    {
+      "description": "attribution on 40 small cases: correct_row >=38 and correct_column >=38.",
+      "id": "S4",
+      "observed": {
+        "cases": 40,
+        "column_accuracy": 1.0,
+        "correct_column": 40,
+        "correct_row": 40,
+        "min_margin_row_score_ratio": 13.325069226027969,
+        "row_accuracy": 1.0
+      },
+      "passed": true,
+      "threshold": "40 cases; correct_row >=38; correct_column >=38"
+    },
+    {
+      "description": "repairs.json 0 changed training cells above 1e-10 across 10 fresh held-out-label perturbations per each of 40 repaired cases; unchanged training row IDs and feature dimensions.",
+      "id": "S5",
+      "observed": {
+        "all_cases_have_ten_fresh_perturbations": true,
+        "all_feature_dimensions_unchanged": true,
+        "all_training_row_ids_unchanged": true,
+        "cases": 40,
+        "changed_training_cells_above_1e-10": 0,
+        "max_abs_delta": 0.0,
+        "perturbations_per_case": 10,
+        "total_perturbation_steps": 1200
+      },
+      "passed": true,
+      "threshold": "40 cases x 10 fresh perturbations; 0 changed training cells >1e-10; row IDs and feature dimensions unchanged"
+    }
+  ],
+  "criteria_source": "proposals/batch-09-selected.md#foldfence (copied to GATE.md before implementation)",
+  "environment": {
+    "category-encoders": "2.13.0",
+    "foldfence": "0.1.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "pytest": "8.3.5",
+    "python": "3.12.13",
+    "scikit-learn": "1.9.1"
+  },
+  "gate": "foldfence",
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "clean nested encodings routinely flagged",
+      "id": "K1",
+      "observed": {
+        "clean_nested_false_positive": 0,
+        "clean_nested_total": 36,
+        "rule": "triggered if >1 clean nested encoding flagged or total safe false positives >1",
+        "safe_false_positive": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "test accidentally changes split membership",
+      "id": "K2",
+      "observed": {
+        "per_case_violations": 0,
+        "per_entry_violations": 0,
+        "per_phase_checks": {
+          "attribution": 2606,
+          "detection": 5184,
+          "global_oof": 144,
+          "repairs": 3960
+        },
+        "per_phase_violations": {
+          "attribution": 0,
+          "detection": 0,
+          "global_oof": 0,
+          "repairs": 0
+        },
+        "rule": "triggered if any split/row-ID membership violation is observed or no invariants were checked",
+        "split_membership_checks_total": 11894,
+        "split_membership_violations_total": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "repair removes all target-derived features",
+      "id": "K3",
+      "observed": {
+        "cases": 40,
+        "cases_failing_target_feature_retention": [],
+        "max_target_derived_columns_after": 2,
+        "min_target_derived_columns_after": 2,
+        "min_training_label_dependent_cells": 400,
+        "rule": "triggered if any repaired case removes all target-derived features, changes feature dimensions, or has no repaired feature cells dependent on training labels"
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "missing_reports": [],
+  "reports_integrity": {
+    "checked_files": {
+      "attribution.json": "3d1e10f6244bf74e9452c0b2b69fc93ac6fd8d3967757e13fe9d5ababfd038d5",
+      "coverage.json": "be61f1524e94896d714b43556e534a7ca5a165dc98b554ed41420f0f2f839276",
+      "detection.json": "bd00f3f50aee80a62f2242c56529fd672b0b45a241ef7233f83f8576a03e74d7",
+      "findings.md": "6e53efc5a9a1a914e38a235e08fab0766ff7cfd4ed7faf7727bf57ce0d8f28ad",
+      "global_oof.json": "d8f078a4322f7fa38235cb24aacacc831f21ce257055fd912208b60f440ee056",
+      "repairs.json": "bdea280753f6226127cf2dbc0f7e20b6844d1b3546b4858c2436bc808664a051"
+    },
+    "manifest": "run_manifest.json",
+    "mismatches": [],
+    "ok": true
+  },
+  "version": "0.1.0"
+}

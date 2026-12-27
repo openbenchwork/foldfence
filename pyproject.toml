@@ -1,0 +1,52 @@
+[project]
+name = "foldfence"
+version = "0.1.0"
+description = "Detect validation-label leakage into out-of-fold training features, attribute influencing cells, and verify nested fold-local repairs."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = {text = "Apache-2.0"}
+authors = [{name = "openbenchwork"}]
+dependencies = [
+  "category-encoders==2.13.0",
+  "numpy==2.2.6",
+  "pandas==2.2.3",
+  "scikit-learn==1.9.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==8.3.5",
+  "ruff==0.11.2",
+]
+
+[project.scripts]
+foldfence = "foldfence.cli:main"
+
+[project.entry-points.pytest11]
+foldfence = "foldfence.pytest_plugin"
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/foldfence"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+  "live: exercises real pinned scikit-learn / Category Encoders target encoders",
+  "gate: checks pre-registered gate evidence",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.uv]
+package = true

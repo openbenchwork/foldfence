@@ -1,0 +1,6164 @@
+{
+  "configurations": 144,
+  "cross_cells": {
+    "declared": 144,
+    "max_configs_per_combination": 1,
+    "min_configs_per_combination": 1,
+    "populated": 144
+  },
+  "dimensions": {
+    "arrangements": {
+      "global_oof_grouped": 36,
+      "global_oof_kfold": 36,
+      "nested_fold_oof": 36,
+      "outer_fit_direct": 36
+    },
+    "datasets": {
+      "d100_binary_a": 24,
+      "d120_binary_b": 24,
+      "d160_continuous_c": 24,
+      "d240_binary_d": 24,
+      "d360_continuous_e": 24,
+      "d600_binary_f": 24
+    },
+    "libraries": {
+      "category_encoders": 72,
+      "sklearn": 72
+    },
+    "split_strategies": {
+      "group_kfold": 48,
+      "shuffled_kfold": 48,
+      "stratified_kfold": 48
+    }
+  },
+  "entries": [
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__stratified_kfold__global_oof_kfold__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__stratified_kfold__global_oof_grouped__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__stratified_kfold__nested_fold_oof__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__stratified_kfold__outer_fit_direct__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__stratified_kfold__global_oof_kfold__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__stratified_kfold__global_oof_grouped__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__stratified_kfold__nested_fold_oof__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__stratified_kfold__outer_fit_direct__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4000,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__shuffled_kfold__global_oof_kfold__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__shuffled_kfold__global_oof_grouped__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__shuffled_kfold__nested_fold_oof__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__shuffled_kfold__outer_fit_direct__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_kfold__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_grouped__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__shuffled_kfold__nested_fold_oof__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__shuffled_kfold__outer_fit_direct__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "fold_val_rows": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4010,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__group_kfold__global_oof_kfold__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__group_kfold__global_oof_grouped__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__group_kfold__nested_fold_oof__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "sklearn__group_kfold__outer_fit_direct__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__group_kfold__global_oof_kfold__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__group_kfold__global_oof_grouped__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__group_kfold__nested_fold_oof__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 600,
+      "config_id": "category_encoders__group_kfold__outer_fit_direct__d100_binary_a",
+      "dataset_id": "d100_binary_a",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        74,
+        74,
+        74,
+        78
+      ],
+      "fold_val_rows": [
+        26,
+        26,
+        26,
+        22
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 100,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4020,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__stratified_kfold__global_oof_kfold__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__stratified_kfold__global_oof_grouped__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__stratified_kfold__nested_fold_oof__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__stratified_kfold__outer_fit_direct__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__stratified_kfold__global_oof_kfold__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__stratified_kfold__global_oof_grouped__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__stratified_kfold__nested_fold_oof__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__stratified_kfold__outer_fit_direct__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4100,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__shuffled_kfold__global_oof_kfold__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__shuffled_kfold__global_oof_grouped__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__shuffled_kfold__nested_fold_oof__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__shuffled_kfold__outer_fit_direct__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_kfold__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_grouped__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__shuffled_kfold__nested_fold_oof__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__shuffled_kfold__outer_fit_direct__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4110,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__group_kfold__global_oof_kfold__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__group_kfold__global_oof_grouped__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__group_kfold__nested_fold_oof__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "sklearn__group_kfold__outer_fit_direct__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__group_kfold__global_oof_kfold__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__group_kfold__global_oof_grouped__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__group_kfold__nested_fold_oof__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 720,
+      "config_id": "category_encoders__group_kfold__outer_fit_direct__d120_binary_b",
+      "dataset_id": "d120_binary_b",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "fold_val_rows": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 8,
+      "n_rows": 120,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4120,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__stratified_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__stratified_kfold__global_oof_grouped__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__stratified_kfold__nested_fold_oof__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__stratified_kfold__outer_fit_direct__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__stratified_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__stratified_kfold__global_oof_grouped__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__stratified_kfold__nested_fold_oof__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__stratified_kfold__outer_fit_direct__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4200,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__shuffled_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__shuffled_kfold__global_oof_grouped__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__shuffled_kfold__nested_fold_oof__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__shuffled_kfold__outer_fit_direct__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_grouped__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__shuffled_kfold__nested_fold_oof__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__shuffled_kfold__outer_fit_direct__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "fold_val_rows": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4210,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__group_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__group_kfold__global_oof_grouped__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__group_kfold__nested_fold_oof__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "sklearn__group_kfold__outer_fit_direct__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__group_kfold__global_oof_kfold__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__group_kfold__global_oof_grouped__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__group_kfold__nested_fold_oof__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 960,
+      "config_id": "category_encoders__group_kfold__outer_fit_direct__d160_continuous_c",
+      "dataset_id": "d160_continuous_c",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        112,
+        112,
+        128,
+        128
+      ],
+      "fold_val_rows": [
+        48,
+        48,
+        32,
+        32
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 160,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4220,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__stratified_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__stratified_kfold__global_oof_grouped__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__stratified_kfold__nested_fold_oof__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__stratified_kfold__outer_fit_direct__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__stratified_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__stratified_kfold__global_oof_grouped__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__stratified_kfold__nested_fold_oof__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__stratified_kfold__outer_fit_direct__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4300,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__shuffled_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__shuffled_kfold__global_oof_grouped__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__shuffled_kfold__nested_fold_oof__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__shuffled_kfold__outer_fit_direct__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_grouped__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__shuffled_kfold__nested_fold_oof__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__shuffled_kfold__outer_fit_direct__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "fold_val_rows": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4310,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__group_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__group_kfold__global_oof_grouped__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__group_kfold__nested_fold_oof__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "sklearn__group_kfold__outer_fit_direct__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__group_kfold__global_oof_kfold__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__group_kfold__global_oof_grouped__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__group_kfold__nested_fold_oof__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 1440,
+      "config_id": "category_encoders__group_kfold__outer_fit_direct__d240_binary_d",
+      "dataset_id": "d240_binary_d",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        168,
+        168,
+        192,
+        192
+      ],
+      "fold_val_rows": [
+        72,
+        72,
+        48,
+        48
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 10,
+      "n_rows": 240,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4320,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__stratified_kfold__global_oof_kfold__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__stratified_kfold__global_oof_grouped__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__stratified_kfold__nested_fold_oof__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__stratified_kfold__outer_fit_direct__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__stratified_kfold__global_oof_kfold__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__stratified_kfold__global_oof_grouped__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__stratified_kfold__nested_fold_oof__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__stratified_kfold__outer_fit_direct__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4400,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__shuffled_kfold__global_oof_kfold__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__shuffled_kfold__global_oof_grouped__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__shuffled_kfold__nested_fold_oof__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__shuffled_kfold__outer_fit_direct__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_kfold__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_grouped__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__shuffled_kfold__nested_fold_oof__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__shuffled_kfold__outer_fit_direct__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4410,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__group_kfold__global_oof_kfold__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__group_kfold__global_oof_grouped__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__group_kfold__nested_fold_oof__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "sklearn__group_kfold__outer_fit_direct__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__group_kfold__global_oof_kfold__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__group_kfold__global_oof_grouped__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__group_kfold__nested_fold_oof__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 2160,
+      "config_id": "category_encoders__group_kfold__outer_fit_direct__d360_continuous_e",
+      "dataset_id": "d360_continuous_e",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "continuous"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        270,
+        270,
+        270,
+        270
+      ],
+      "fold_val_rows": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 12,
+      "n_rows": 360,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4420,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "continuous"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__stratified_kfold__global_oof_kfold__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__stratified_kfold__global_oof_grouped__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__stratified_kfold__nested_fold_oof__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__stratified_kfold__outer_fit_direct__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__stratified_kfold__global_oof_kfold__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__stratified_kfold__global_oof_grouped__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__stratified_kfold__nested_fold_oof__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__stratified_kfold__outer_fit_direct__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4500,
+      "split_checks": 36,
+      "split_strategy": "stratified_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__shuffled_kfold__global_oof_kfold__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__shuffled_kfold__global_oof_grouped__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__shuffled_kfold__nested_fold_oof__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__shuffled_kfold__outer_fit_direct__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_kfold__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__shuffled_kfold__global_oof_grouped__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__shuffled_kfold__nested_fold_oof__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__shuffled_kfold__outer_fit_direct__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        450,
+        450,
+        450,
+        450
+      ],
+      "fold_val_rows": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4510,
+      "split_checks": 36,
+      "split_strategy": "shuffled_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__group_kfold__global_oof_kfold__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__group_kfold__global_oof_grouped__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__group_kfold__nested_fold_oof__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "sklearn__group_kfold__outer_fit_direct__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "library": "sklearn",
+        "smooth": "auto",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "sklearn",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_kfold",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__group_kfold__global_oof_kfold__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "global_oof_grouped",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__group_kfold__global_oof_grouped__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": true,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": true,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "nested_fold_oof",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__group_kfold__nested_fold_oof__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    },
+    {
+      "arrangement": "outer_fit_direct",
+      "baseline_feature_cells_compared": 3600,
+      "config_id": "category_encoders__group_kfold__outer_fit_direct__d600_binary_f",
+      "dataset_id": "d600_binary_f",
+      "detector_unsafe": false,
+      "encoder": {
+        "ce_min_samples_leaf": 20,
+        "ce_smoothing": 10.0,
+        "library": "category_encoders",
+        "target_type": "binary"
+      },
+      "executed": true,
+      "feature_columns": [
+        "cat_a",
+        "cat_b"
+      ],
+      "fold_train_rows": [
+        440,
+        440,
+        440,
+        480
+      ],
+      "fold_val_rows": [
+        160,
+        160,
+        160,
+        120
+      ],
+      "inner_n_splits": 3,
+      "library": "category_encoders",
+      "n_features": 2,
+      "n_groups": 15,
+      "n_rows": 600,
+      "oracle_unsafe": false,
+      "outer_folds": 4,
+      "outer_n_splits": 4,
+      "seed": 4520,
+      "split_checks": 36,
+      "split_strategy": "group_kfold",
+      "split_violations": 0,
+      "target_type": "binary"
+    }
+  ],
+  "executed_configurations": 144,
+  "generated_by": "experiments/run_all.py",
+  "phase": "coverage",
+  "row_count_range": {
+    "max": 600,
+    "min": 100
+  },
+  "unique_config_ids": 144
+}
