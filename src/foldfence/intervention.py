@@ -170,19 +170,23 @@ def compare_feature_frames(
     max_abs_delta = float(delta.max()) if delta.size else 0.0
     top_changes: list[dict[str, Any]] = []
     if changed_cells > 0 and max_top > 0:
-        # Top changed cells by absolute delta (bounded for report size).
-        k = min(max_top, changed_cells)
-        flat_idx = np.argpartition(delta.ravel(), -k)[-k:]
-        flat_idx = flat_idx[np.argsort(-delta.ravel()[flat_idx])]
-        row_ids = list(baseline.index)
+        # Top changed cells by absolute delta, with a complete deterministic
+        # tie-break: (delta desc, train row id asc, column asc).  The previous
+        # argpartition tie order could differ across CPUs/NumPy builds.
+        ncols = delta.shape[1]
+        flat = delta.ravel()
+        critical = np.flatnonzero(flat > tolerance)
+        row_ids = [int(v) for v in baseline.index]
         cols = list(baseline.columns)
-        for flat in flat_idx:
-            if delta.ravel()[flat] <= tolerance:
-                continue
-            r, c = divmod(int(flat), delta.shape[1])
+        ordered = sorted(
+            (int(idx) for idx in critical),
+            key=lambda idx: (-float(flat[idx]), row_ids[idx // ncols], cols[idx % ncols]),
+        )
+        for idx in ordered[:max_top]:
+            r, c = divmod(idx, ncols)
             top_changes.append(
                 {
-                    "train_row_id": int(row_ids[r]),
+                    "train_row_id": row_ids[r],
                     "column": cols[c],
                     "baseline": float(base_arr[r, c]),
                     "perturbed": float(pert_arr[r, c]),
